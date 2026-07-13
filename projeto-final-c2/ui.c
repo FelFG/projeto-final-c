@@ -81,10 +81,10 @@ void ui_credits_screen(void) {
     mvprintw(2, 20, "=== CREDITOS ===");
     attroff(COLOR_PAIR(C_TITLE) | A_BOLD);
     mvprintw(5,  10, "Dungeon Forge - Projeto Final de Laboratorio de C");
-    mvprintw(7,  10, "Programacao ...... Voce");
+    mvprintw(7,  10, "Programacao ...... Felipe Milagres");
     mvprintw(8,  10, "Engine ........... ncurses");
-    mvprintw(9,  10, "Design ASCII ..... classic roguelike");
-    mvprintw(11, 10, "Agradecimentos: professor, colegas e cafe.");
+    mvprintw(9,  10, "Design ASCII ..... Inpirado em Adventure 1980");
+    mvprintw(11, 10, "Agradecimentos ao professor Rúben.");
     mvprintw(14, 10, "Pressione qualquer tecla para voltar.");
     refresh();
     getch();

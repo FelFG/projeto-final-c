@@ -51,12 +51,6 @@ make
 pacman -S mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-ncurses
 make
 ./jogo
-```
-
-Sem `make`:
-```bash
-gcc -Wall -O2 main.c rooms.c player.c enemies.c ui.c -o jogo -lncurses
-```
 
 ## Estrutura
 ```
